@@ -2,7 +2,7 @@
 
 ## 2.6.x版本之前的异步方式
 
-在2.6.x及之前的版本提供了一定的异步编程能力，包括Consumer端[异步调用](http://dubbo.apache.org/books/dubbo-user-book/demos/async-call.html)、[参数回调](http://dubbo.apache.org/books/dubbo-user-book/demos/callback-parameter.html)、[事件通知](http://dubbo.apache.org/books/dubbo-user-book/demos/events-notify.html)等，在上面的文档链接中有关于使用方式的简单介绍和Demo。
+在2.6.x及之前的版本提供了一定的异步编程能力，包括Consumer端[异步调用](http://dubbo.apache.org/#/docs/user/demos/async-call.md?lang=zh-cn)、[参数回调](http://dubbo.apache.org/#/docs/user/demos/callback-parameter.md?lang=zh-cn)、[事件通知](http://dubbo.apache.org/#/docs/user/demos/events-notify.md?lang=zh-cn)等，在上面的文档链接中有关于使用方式的简单介绍和Demo。
 
 但当前的异步方式存在以下问题：
 
